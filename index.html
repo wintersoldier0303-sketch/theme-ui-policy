@@ -1,214 +1,437 @@
 <!doctype html>
 <html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ThemeUI Privacy Policy</title>
-<meta name="description" content="How the ThemeUI launcher for Android handles your data.">
-<style>
-  :root {
-    --bg: #FBF8FF; --surface: #FFFFFF; --text: #1E1630; --muted: #5E5375; --line: #E7E0F2;
-    --accent: #7C4DDB; --chip: #F2ECFC;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root { --bg: #100B20; --surface: #1B1430; --text: #FFF8FF; --muted: #B9AACD; --line: #2C2046; --accent: #C49BFF; --chip: #241A3D; }
-  }
-  * { box-sizing: border-box; }
-  body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
-  .wrap { max-width: 760px; margin: 0 auto; padding: 40px 20px 72px; }
-  header { display: flex; align-items: center; gap: 14px; }
-  .mark { width: 52px; height: 52px; border-radius: 15px; flex: none; overflow: hidden; }
-  h1 { font-size: 28px; line-height: 1.2; margin: 0; letter-spacing: -.3px; }
-  .date { color: var(--muted); font-size: 14px; margin: 2px 0 0; }
-  nav.lang { margin: 28px 0 8px; display: flex; gap: 8px; }
-  nav.lang a { padding: 6px 14px; border-radius: 20px; background: var(--chip); color: var(--text); text-decoration: none; font-size: 14px; font-weight: 600; }
-  h2 { font-size: 19px; margin: 34px 0 8px; }
-  h3 { font-size: 16px; margin: 20px 0 4px; }
-  p, li { color: var(--text); }
-  ul { padding-left: 22px; margin: 8px 0; }
-  li { margin: 4px 0; }
-  .muted { color: var(--muted); }
-  .box { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 16px 18px; margin: 16px 0; }
-  table { width: 100%; border-collapse: collapse; font-size: 15px; margin: 8px 0; }
-  th, td { text-align: left; vertical-align: top; padding: 9px 10px; border-bottom: 1px solid var(--line); }
-  th { font-weight: 600; color: var(--muted); font-size: 13px; text-transform: uppercase; letter-spacing: .4px; }
-  a { color: var(--accent); }
-  hr { border: 0; border-top: 1px solid var(--line); margin: 56px 0 8px; }
-  @media (max-width: 560px) { th:first-child, td:first-child { width: 38%; } }
-</style>
-</head>
-<body>
-<div class="wrap">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>ThemeUI Privacy Policy</title>
+        <meta name="description" content="How the ThemeUI launcher for Android handles your data.">
+        <style>
+            :root {
+                --bg: #FBF8FF;
+                --surface: #FFFFFF;
+                --text: #1E1630;
+                --muted: #5E5375;
+                --line: #E7E0F2;
+                --accent: #7C4DDB;
+                --chip: #F2ECFC;
+            }
 
-<header>
-  <div class="mark"><svg viewBox="18 18 72 72" width="52" height="52" aria-hidden="true">
-    <defs><linearGradient id="g" x1="0" y1="0" x2="108" y2="108" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#FF8FC8"/><stop offset=".55" stop-color="#9B72FF"/><stop offset="1" stop-color="#65E7E1"/></linearGradient></defs>
-    <rect x="18" y="18" width="72" height="72" fill="url(#g)"/>
-    <path fill="#fff" transform="rotate(-42 54 54)" d="M36,46h22a10,10 0 0 1 10,10v0a10,10 0 0 1 -10,10h-22a10,10 0 0 1 -10,-10v0a10,10 0 0 1 10,-10z"/>
-    <path fill="#fff" fill-opacity=".75" transform="rotate(48 54 54)" d="M50,42h22a10,10 0 0 1 10,10v0a10,10 0 0 1 -10,10h-22a10,10 0 0 1 -10,-10v0a10,10 0 0 1 10,-10z"/>
-    <path fill="#fff" d="M74,30q1.5,6 7,7.5q-5.5,1.5 -7,7.5q-1.5,-6 -7,-7.5q5.5,-1.5 7,-7.5z"/></svg></div>
-  <div>
-    <h1>ThemeUI Privacy Policy</h1>
-    <p class="date">Effective date: October 17, 2026</p>
-  </div>
-</header>
+            @media (prefers-color-scheme: dark) {
+                :root {
+                    --bg: #100B20;
+                    --surface: #1B1430;
+                    --text: #FFF8FF;
+                    --muted: #B9AACD;
+                    --line: #2C2046;
+                    --accent: #C49BFF;
+                    --chip: #241A3D;
+                }
+            }
 
-<nav class="lang"><a href="#en">English</a><a href="#vi">Tiếng Việt</a></nav>
+            * {
+                box-sizing: border-box;
+            }
 
-<!-- ============================================================== English -->
-<section id="en" lang="en">
+            body {
+                margin: 0;
+                background: var(--bg);
+                color: var(--text);
+                font: 16px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+            }
 
-<p>This policy explains how <strong>ThemeUI</strong> (package <code>com.themeui.launcher</code>), a home screen launcher for Android with themes, wallpapers, widgets and icon packs, handles information. ThemeUI is published by <strong>[DEVELOPER NAME]</strong> ("we", "us").</p>
+            .wrap {
+                max-width: 760px;
+                margin: 0 auto;
+                padding: 40px 20px 72px;
+            }
 
-<div class="box">
-  <strong>In short</strong>
-  <ul>
-    <li>ThemeUI has no accounts and no sign-in.</li>
-    <li>Your app list, photos, notifications and settings are used on your phone only. We do not upload them and we do not run servers that store your data.</li>
-    <li>The app downloads theme content from a file host (GitHub). Ads and in-app purchases are handled by Google.</li>
-  </ul>
-</div>
+            header {
+                display: flex;
+                align-items: center;
+                gap: 14px;
+            }
 
-<h2>1. Information the app uses on your device</h2>
-<p>A launcher needs some access to your phone to work. Everything below is processed on your device and is not sent to us.</p>
-<table>
-  <tr><th>What</th><th>Why and how</th></tr>
-  <tr><td>List of installed apps</td><td>To show your apps on the home screen and in the app drawer, sort and search them, and match each app to an icon in your theme. App names and icons are read from Android and stay on the device.</td></tr>
-  <tr><td>Notification counts (optional)</td><td>Only if you turn on <em>Notification dots</em> and grant notification access in Android Settings. ThemeUI counts unread notifications per app to show a badge on the icon. It does not read, store or send the content of your notifications. You can turn this off at any time in Android Settings.</td></tr>
-  <tr><td>Photos you choose</td><td>Only when you add a photo to a photo widget. You pick the picture with the Android photo picker; ThemeUI keeps a resized copy in its private storage so the widget can show it. The photo is never uploaded.</td></tr>
-  <tr><td>Widgets from other apps</td><td>If you add Android widgets to your home screen, ThemeUI displays them. The content of those widgets comes from the apps that provide them.</td></tr>
-  <tr><td>Your settings</td><td>Chosen theme, wallpaper, icon pack, layout, folders, favorites, language and Pro status are saved in the app's private storage.</td></tr>
-</table>
-<p>If you have turned on Android device backup, Android may include ThemeUI's settings in your backup to your Google account. This is handled by Google under its own privacy policy.</p>
+            .mark {
+                width: 52px;
+                height: 52px;
+                border-radius: 15px;
+                flex: none;
+                overflow: hidden;
+            }
 
-<h2>2. Permissions</h2>
-<ul>
-  <li><strong>Internet and network state</strong>: to download themes, wallpapers, widgets and icon packs.</li>
-  <li><strong>Set wallpaper</strong>: to apply the wallpaper you choose to your home and lock screens.</li>
-  <li><strong>Expand status bar</strong>: so you can swipe down on the home screen to open notifications.</li>
-  <li><strong>Request uninstall</strong>: to open Android's uninstall dialog when you choose Uninstall on an app. Android always asks you to confirm.</li>
-  <li><strong>Home app role</strong>: ThemeUI only replaces your home screen after you choose it as the default home app. You can switch back in Android Settings &gt; Apps &gt; Default apps.</li>
-  <li><strong>Notification access</strong> (optional) and <strong>widget access</strong> (asked by Android for each widget provider), as described above.</li>
-</ul>
+            h1 {
+                font-size: 28px;
+                line-height: 1.2;
+                margin: 0;
+                letter-spacing: -.3px;
+            }
 
-<h2>3. Information that leaves your device</h2>
-<h3>Downloading content</h3>
-<p>Themes, wallpapers, icon packs and widget art are downloaded over an encrypted connection (HTTPS) from GitHub (<code>raw.githubusercontent.com</code>), which hosts our content files. Like any web server, GitHub receives your IP address and basic technical information about each request (such as the time and the file requested). We do not send any personal information with these requests. See the <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">GitHub Privacy Statement</a>.</p>
+            .date {
+                color: var(--muted);
+                font-size: 14px;
+                margin: 2px 0 0;
+            }
 
-<h3>Advertising</h3>
-<p>Some content can be unlocked by watching a short ad. Ads are provided by Google AdMob. When an ad is requested or shown, AdMob may collect your device's advertising ID, IP address, approximate location derived from the IP address, device and app information, and how you interact with the ad, to show ads, measure them and prevent fraud. Where required by law (for example in the EEA, UK and Switzerland), the app asks for your consent before ads use personal data. You can reset or delete your advertising ID in Android Settings &gt; Privacy &gt; Ads (on some phones: Settings &gt; Google &gt; Ads). See <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">how Google uses information from apps that use its services</a>. ThemeUI Pro removes ads.</p>
+            nav.lang {
+                margin: 28px 0 8px;
+                display: flex;
+                gap: 8px;
+            }
 
-<h3>Purchases</h3>
-<p>ThemeUI Pro is bought through Google Play. Payment is handled entirely by Google; we never see your card or payment details. The app receives a confirmation from Google Play so it can unlock Pro on your device and restore it later. See the <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>.</p>
+            nav.lang a {
+                padding: 6px 14px;
+                border-radius: 20px;
+                background: var(--chip);
+                color: var(--text);
+                text-decoration: none;
+                font-size: 14px;
+                font-weight: 600;
+            }
 
-<h3>Web search and links</h3>
-<p>If you search the web from the app drawer, ThemeUI opens your search in your browser (Google Search). Sharing, rating the app and opening this policy also hand off to other apps. What those apps do is covered by their own policies.</p>
+            h2 {
+                font-size: 19px;
+                margin: 34px 0 8px;
+            }
 
-<p>We do not use analytics or crash-reporting tools, we do not sell your information, and we do not share it with data brokers.</p>
+            h3 {
+                font-size: 16px;
+                margin: 20px 0 4px;
+            }
 
-<h2>4. Keeping and deleting data</h2>
-<p>Because your information stays on your device, you control it:</p>
-<ul>
-  <li>Remove downloaded content in ThemeUI: Settings &gt; Downloaded content &gt; Clear.</li>
-  <li>Remove all ThemeUI data: Android Settings &gt; Apps &gt; ThemeUI &gt; Storage &gt; Clear storage, or uninstall the app.</li>
-  <li>Data collected by Google for ads or purchases is kept and deleted under Google's policies. You can manage it at <a href="https://myaccount.google.com/" rel="noopener">myaccount.google.com</a>.</li>
-</ul>
+            p, li {
+                color: var(--text);
+            }
 
-<h2>5. Children</h2>
-<p>ThemeUI is not directed at children under 13, and we do not knowingly collect personal information from children. If you believe a child has provided personal information through the app, contact us and we will help remove it.</p>
+            ul {
+                padding-left: 22px;
+                margin: 8px 0;
+            }
 
-<h2>6. Your rights</h2>
-<p>Depending on where you live (for example under the GDPR in the EU or the CCPA in California), you may have rights to access, correct, delete or object to the processing of your personal information. We do not hold personal information about you on our own systems, but you can contact us with any request or question and we will respond within 30 days.</p>
+            li {
+                margin: 4px 0;
+            }
 
-<h2>7. Security</h2>
-<p>Downloads use HTTPS, and files are stored in the app's private storage, which other apps cannot read. No method of storage or transfer is completely secure, but we work to protect the app and its content.</p>
+            .muted {
+                color: var(--muted);
+            }
 
-<h2>8. Changes to this policy</h2>
-<p>If we change how ThemeUI handles information, we will update this page and the effective date above. Significant changes will also be noted in the app's release notes on Google Play.</p>
+            .box {
+                background: var(--surface);
+                border: 1px solid var(--line);
+                border-radius: 16px;
+                padding: 16px 18px;
+                margin: 16px 0;
+            }
 
-<h2>9. Contact</h2>
-<p>[DEVELOPER NAME]<br>Email: <a href="mailto:[CONTACT EMAIL]">[CONTACT EMAIL]</a></p>
-</section>
+            table {
+                width: 100%;
+                border-collapse: collapse;
+                font-size: 15px;
+                margin: 8px 0;
+            }
 
-<hr>
+            th, td {
+                text-align: left;
+                vertical-align: top;
+                padding: 9px 10px;
+                border-bottom: 1px solid var(--line);
+            }
 
-<!-- ============================================================== Tiếng Việt -->
-<section id="vi" lang="vi">
-<h1 style="font-size:24px;margin-top:24px">Chính sách quyền riêng tư của ThemeUI</h1>
-<p class="date">Có hiệu lực từ: 17/10/2026</p>
+            th {
+                font-weight: 600;
+                color: var(--muted);
+                font-size: 13px;
+                text-transform: uppercase;
+                letter-spacing: .4px;
+            }
 
-<p>Chính sách này giải thích cách <strong>ThemeUI</strong> (gói <code>com.themeui.launcher</code>), ứng dụng màn hình chính (launcher) cho Android với theme, hình nền, widget và bộ icon, xử lý thông tin. ThemeUI do <strong>[DEVELOPER NAME]</strong> ("chúng tôi") phát hành.</p>
+            a {
+                color: var(--accent);
+            }
 
-<div class="box">
-  <strong>Tóm tắt</strong>
-  <ul>
-    <li>ThemeUI không có tài khoản và không cần đăng nhập.</li>
-    <li>Danh sách ứng dụng, ảnh, thông báo và cài đặt của bạn chỉ được dùng trên điện thoại. Chúng tôi không tải chúng lên và không có máy chủ lưu dữ liệu của bạn.</li>
-    <li>Ứng dụng tải nội dung theme từ dịch vụ lưu trữ tệp (GitHub). Quảng cáo và mua hàng trong ứng dụng do Google xử lý.</li>
-  </ul>
-</div>
+            hr {
+                border: 0;
+                border-top: 1px solid var(--line);
+                margin: 56px 0 8px;
+            }
 
-<h2>1. Thông tin ứng dụng dùng trên thiết bị</h2>
-<p>Một launcher cần một số quyền truy cập để hoạt động. Mọi thứ dưới đây được xử lý trên thiết bị và không gửi cho chúng tôi.</p>
-<table>
-  <tr><th>Thông tin</th><th>Lý do và cách dùng</th></tr>
-  <tr><td>Danh sách ứng dụng đã cài</td><td>Để hiện ứng dụng trên màn hình chính và ngăn kéo ứng dụng, sắp xếp, tìm kiếm, và gán mỗi ứng dụng với icon trong theme. Tên và icon ứng dụng được đọc từ Android và chỉ nằm trên thiết bị.</td></tr>
-  <tr><td>Số thông báo (tùy chọn)</td><td>Chỉ khi bạn bật <em>Chấm thông báo</em> và cấp quyền truy cập thông báo trong Cài đặt Android. ThemeUI đếm số thông báo chưa đọc của từng ứng dụng để hiện chấm trên icon. Ứng dụng không đọc, lưu hay gửi nội dung thông báo. Bạn có thể tắt bất cứ lúc nào trong Cài đặt Android.</td></tr>
-  <tr><td>Ảnh bạn chọn</td><td>Chỉ khi bạn thêm ảnh vào widget ảnh. Bạn chọn ảnh bằng trình chọn ảnh của Android; ThemeUI giữ một bản thu nhỏ trong bộ nhớ riêng của ứng dụng để widget hiển thị. Ảnh không bao giờ được tải lên.</td></tr>
-  <tr><td>Widget của ứng dụng khác</td><td>Nếu bạn thêm widget Android lên màn hình chính, ThemeUI hiển thị chúng. Nội dung widget do chính ứng dụng cung cấp widget đó tạo ra.</td></tr>
-  <tr><td>Cài đặt của bạn</td><td>Theme, hình nền, bộ icon, bố cục, thư mục, mục yêu thích, ngôn ngữ và trạng thái Pro được lưu trong bộ nhớ riêng của ứng dụng.</td></tr>
-</table>
-<p>Nếu bạn đã bật sao lưu thiết bị Android, Android có thể đưa cài đặt của ThemeUI vào bản sao lưu trong tài khoản Google của bạn. Việc này do Google xử lý theo chính sách riêng của Google.</p>
-
-<h2>2. Quyền truy cập</h2>
-<ul>
-  <li><strong>Internet và trạng thái mạng</strong>: để tải theme, hình nền, widget và bộ icon.</li>
-  <li><strong>Đặt hình nền</strong>: để áp dụng hình nền bạn chọn cho màn hình chính và màn hình khóa.</li>
-  <li><strong>Mở thanh trạng thái</strong>: để bạn vuốt xuống trên màn hình chính là mở thanh thông báo.</li>
-  <li><strong>Yêu cầu gỡ cài đặt</strong>: để mở hộp thoại gỡ ứng dụng của Android khi bạn chọn Gỡ cài đặt. Android luôn hỏi bạn xác nhận.</li>
-  <li><strong>Vai trò ứng dụng màn hình chính</strong>: ThemeUI chỉ thay màn hình chính sau khi bạn chọn nó làm ứng dụng màn hình chính mặc định. Bạn có thể đổi lại trong Cài đặt Android &gt; Ứng dụng &gt; Ứng dụng mặc định.</li>
-  <li><strong>Truy cập thông báo</strong> (tùy chọn) và <strong>quyền tạo widget</strong> (Android hỏi riêng cho từng nhà cung cấp widget), như mô tả ở trên.</li>
-</ul>
-
-<h2>3. Thông tin rời khỏi thiết bị</h2>
-<h3>Tải nội dung</h3>
-<p>Theme, hình nền, bộ icon và ảnh widget được tải qua kết nối mã hóa (HTTPS) từ GitHub (<code>raw.githubusercontent.com</code>), nơi lưu các tệp nội dung của chúng tôi. Như mọi máy chủ web, GitHub nhận địa chỉ IP và thông tin kỹ thuật cơ bản của mỗi yêu cầu (như thời gian và tệp được tải). Chúng tôi không gửi thông tin cá nhân nào kèm các yêu cầu này. Xem <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">Tuyên bố quyền riêng tư của GitHub</a>.</p>
-
-<h3>Quảng cáo</h3>
-<p>Một số nội dung có thể mở khóa bằng cách xem một quảng cáo ngắn. Quảng cáo do Google AdMob cung cấp. Khi quảng cáo được yêu cầu hoặc hiển thị, AdMob có thể thu thập mã nhận dạng quảng cáo của thiết bị, địa chỉ IP, vị trí gần đúng suy ra từ IP, thông tin thiết bị và ứng dụng, và cách bạn tương tác với quảng cáo, nhằm hiển thị, đo lường quảng cáo và chống gian lận. Khi luật yêu cầu (ví dụ ở EEA, Vương quốc Anh và Thụy Sĩ), ứng dụng sẽ xin sự đồng ý của bạn trước khi quảng cáo dùng dữ liệu cá nhân. Bạn có thể đặt lại hoặc xóa mã nhận dạng quảng cáo trong Cài đặt Android &gt; Quyền riêng tư &gt; Quảng cáo (một số máy: Cài đặt &gt; Google &gt; Quảng cáo). Xem <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">cách Google sử dụng thông tin từ các ứng dụng dùng dịch vụ của Google</a>. ThemeUI Pro không có quảng cáo.</p>
-
-<h3>Mua hàng</h3>
-<p>ThemeUI Pro được mua qua Google Play. Việc thanh toán do Google xử lý hoàn toàn; chúng tôi không bao giờ thấy thông tin thẻ hay thanh toán của bạn. Ứng dụng nhận xác nhận từ Google Play để mở khóa Pro trên thiết bị và khôi phục lại sau này. Xem <a href="https://policies.google.com/privacy" rel="noopener">Chính sách quyền riêng tư của Google</a>.</p>
-
-<h3>Tìm kiếm web và liên kết</h3>
-<p>Nếu bạn tìm kiếm web từ ngăn kéo ứng dụng, ThemeUI mở kết quả trong trình duyệt của bạn (Google Search). Chia sẻ, đánh giá ứng dụng và mở chính sách này cũng chuyển sang ứng dụng khác. Các ứng dụng đó tuân theo chính sách riêng của chúng.</p>
-
-<p>Chúng tôi không dùng công cụ phân tích (analytics) hay báo lỗi (crash reporting), không bán thông tin của bạn và không chia sẻ với bên môi giới dữ liệu.</p>
-
-<h2>4. Lưu giữ và xóa dữ liệu</h2>
-<p>Vì thông tin nằm trên thiết bị của bạn, bạn tự kiểm soát:</p>
-<ul>
-  <li>Xóa nội dung đã tải trong ThemeUI: Cài đặt &gt; Nội dung đã tải &gt; Xóa.</li>
-  <li>Xóa toàn bộ dữ liệu ThemeUI: Cài đặt Android &gt; Ứng dụng &gt; ThemeUI &gt; Bộ nhớ &gt; Xóa bộ nhớ, hoặc gỡ ứng dụng.</li>
-  <li>Dữ liệu Google thu thập cho quảng cáo hoặc mua hàng được lưu và xóa theo chính sách của Google. Bạn có thể quản lý tại <a href="https://myaccount.google.com/" rel="noopener">myaccount.google.com</a>.</li>
-</ul>
-
-<h2>5. Trẻ em</h2>
-<p>ThemeUI không dành cho trẻ em dưới 13 tuổi và chúng tôi không cố ý thu thập thông tin cá nhân của trẻ em. Nếu bạn cho rằng một trẻ em đã cung cấp thông tin cá nhân qua ứng dụng, hãy liên hệ để chúng tôi hỗ trợ xóa.</p>
-
-<h2>6. Quyền của bạn</h2>
-<p>Tùy nơi bạn sống (ví dụ theo GDPR ở EU hoặc CCPA ở California), bạn có thể có quyền truy cập, sửa, xóa hoặc phản đối việc xử lý thông tin cá nhân của mình. Chúng tôi không lưu thông tin cá nhân của bạn trên hệ thống riêng, nhưng bạn có thể liên hệ với mọi yêu cầu hoặc câu hỏi và chúng tôi sẽ trả lời trong vòng 30 ngày.</p>
-
-<h2>7. Bảo mật</h2>
-<p>Việc tải dùng HTTPS, và tệp được lưu trong bộ nhớ riêng của ứng dụng mà ứng dụng khác không đọc được. Không có cách lưu trữ hay truyền tải nào an toàn tuyệt đối, nhưng chúng tôi luôn cố gắng bảo vệ ứng dụng và nội dung.</p>
-
-<h2>8. Thay đổi chính sách</h2>
-<p>Nếu chúng tôi thay đổi cách ThemeUI xử lý thông tin, chúng tôi sẽ cập nhật trang này và ngày hiệu lực ở trên. Thay đổi quan trọng cũng sẽ được ghi trong phần "Có gì mới" của ứng dụng trên Google Play.</p>
-
-<h2>9. Liên hệ</h2>
-<p>[DEVELOPER NAME]<br>Email: <a href="mailto:[CONTACT EMAIL]">[CONTACT EMAIL]</a></p>
-</section>
-
-</div>
-</body>
+            @media (max-width: 560px) {
+                th:first-child, td:first-child {
+                    width: 38%;
+                }
+            }
+        </style>
+    </head>
+    <body>
+        <div class="wrap">
+            <header>
+                <div class="mark">
+                    <svg viewBox="18 18 72 72" width="52" height="52" aria-hidden="true">
+                        <defs>
+                            <linearGradient id="g" x1="0" y1="0" x2="108" y2="108" gradientUnits="userSpaceOnUse">
+                                <stop offset="0" stop-color="#FF8FC8"/>
+                                <stop offset=".55" stop-color="#9B72FF"/>
+                                <stop offset="1" stop-color="#65E7E1"/>
+                            </linearGradient>
+                        </defs>
+                        <rect x="18" y="18" width="72" height="72" fill="url(#g)"/>
+                        <path fill="#fff" transform="rotate(-42 54 54)" d="M36,46h22a10,10 0 0 1 10,10v0a10,10 0 0 1 -10,10h-22a10,10 0 0 1 -10,-10v0a10,10 0 0 1 10,-10z"/>
+                        <path fill="#fff" fill-opacity=".75" transform="rotate(48 54 54)" d="M50,42h22a10,10 0 0 1 10,10v0a10,10 0 0 1 -10,10h-22a10,10 0 0 1 -10,-10v0a10,10 0 0 1 10,-10z"/>
+                        <path fill="#fff" d="M74,30q1.5,6 7,7.5q-5.5,1.5 -7,7.5q-1.5,-6 -7,-7.5q5.5,-1.5 7,-7.5z"/>
+                    </svg>
+                </div>
+                <div>
+                    <h1>ThemeUI Privacy Policy</h1>
+                    <p class="date">Effective date: October 17, 2026</p>
+                </div>
+            </header>
+            <nav class="lang">
+                <a href="#en">English</a>
+                <a href="#vi">Tiếng Việt</a>
+            </nav>
+            <!-- ============================================================== English -->
+            <section id="en" lang="en">
+                <p>
+                    This policy explains how <strong>ThemeUI</strong>
+                    (package <code>com.themeui.launcher</code>
+                    ), a home screen launcher for Android with themes, wallpapers, widgets and icon packs, handles information. ThemeUI is published by <strong>Bee Mach</strong>
+                    ("we", "us").
+                </p>
+                <div class="box">
+                    <strong>In short</strong>
+                    <ul>
+                        <li>ThemeUI has no accounts and no sign-in.</li>
+                        <li>Your app list, photos, notifications and settings are used on your phone only. We do not upload them and we do not run servers that store your data.</li>
+                        <li>The app downloads theme content from a file host (GitHub). Ads and in-app purchases are handled by Google.</li>
+                    </ul>
+                </div>
+                <h2>1. Information the app uses on your device</h2>
+                <p>A launcher needs some access to your phone to work. Everything below is processed on your device and is not sent to us.</p>
+                <table>
+                    <tr>
+                        <th>What</th>
+                        <th>Why and how</th>
+                    </tr>
+                    <tr>
+                        <td>List of installed apps</td>
+                        <td>To show your apps on the home screen and in the app drawer, sort and search them, and match each app to an icon in your theme. App names and icons are read from Android and stay on the device.</td>
+                    </tr>
+                    <tr>
+                        <td>Notification counts (optional)</td>
+                        <td>
+                            Only if you turn on <em>Notification dots</em>
+                            and grant notification access in Android Settings. ThemeUI counts unread notifications per app to show a badge on the icon. It does not read, store or send the content of your notifications. You can turn this off at any time in Android Settings.
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>Photos you choose</td>
+                        <td>Only when you add a photo to a photo widget. You pick the picture with the Android photo picker; ThemeUI keeps a resized copy in its private storage so the widget can show it. The photo is never uploaded.</td>
+                    </tr>
+                    <tr>
+                        <td>Widgets from other apps</td>
+                        <td>If you add Android widgets to your home screen, ThemeUI displays them. The content of those widgets comes from the apps that provide them.</td>
+                    </tr>
+                    <tr>
+                        <td>Your settings</td>
+                        <td>Chosen theme, wallpaper, icon pack, layout, folders, favorites, language and Pro status are saved in the app's private storage.</td>
+                    </tr>
+                </table>
+                <p>If you have turned on Android device backup, Android may include ThemeUI's settings in your backup to your Google account. This is handled by Google under its own privacy policy.</p>
+                <h2>2. Permissions</h2>
+                <ul>
+                    <li>
+                        <strong>Internet and network state</strong>
+                        : to download themes, wallpapers, widgets and icon packs.
+                    </li>
+                    <li>
+                        <strong>Set wallpaper</strong>
+                        : to apply the wallpaper you choose to your home and lock screens.
+                    </li>
+                    <li>
+                        <strong>Expand status bar</strong>
+                        : so you can swipe down on the home screen to open notifications.
+                    </li>
+                    <li>
+                        <strong>Request uninstall</strong>
+                        : to open Android's uninstall dialog when you choose Uninstall on an app. Android always asks you to confirm.
+                    </li>
+                    <li>
+                        <strong>Home app role</strong>
+                        : ThemeUI only replaces your home screen after you choose it as the default home app. You can switch back in Android Settings &gt;Apps &gt;Default apps.
+                    </li>
+                    <li>
+                        <strong>Notification access</strong>
+                        (optional) and <strong>widget access</strong>
+                        (asked by Android for each widget provider), as described above.
+                    </li>
+                </ul>
+                <h2>3. Information that leaves your device</h2>
+                <h3>Downloading content</h3>
+                <p>
+                    Themes, wallpapers, icon packs and widget art are downloaded over an encrypted connection (HTTPS) from GitHub (<code>raw.githubusercontent.com</code>
+                    ), which hosts our content files. Like any web server, GitHub receives your IP address and basic technical information about each request (such as the time and the file requested). We do not send any personal information with these requests. See the <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">GitHub Privacy Statement</a>
+                    .
+                </p>
+                <h3>Advertising</h3>
+                <p>
+                    Some content can be unlocked by watching a short ad. Ads are provided by Google AdMob. When an ad is requested or shown, AdMob may collect your device's advertising ID, IP address, approximate location derived from the IP address, device and app information, and how you interact with the ad, to show ads, measure them and prevent fraud. Where required by law (for example in the EEA, UK and Switzerland), the app asks for your consent before ads use personal data. You can reset or delete your advertising ID in Android Settings &gt;Privacy &gt;Ads (on some phones: Settings &gt;Google &gt;Ads). See <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">how Google uses information from apps that use its services</a>
+                    . ThemeUI Pro removes ads.
+                </p>
+                <h3>Purchases</h3>
+                <p>
+                    ThemeUI Pro is bought through Google Play. Payment is handled entirely by Google; we never see your card or payment details. The app receives a confirmation from Google Play so it can unlock Pro on your device and restore it later. See the <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>
+                    .
+                </p>
+                <h3>Web search and links</h3>
+                <p>If you search the web from the app drawer, ThemeUI opens your search in your browser (Google Search). Sharing, rating the app and opening this policy also hand off to other apps. What those apps do is covered by their own policies.</p>
+                <p>We do not use analytics or crash-reporting tools, we do not sell your information, and we do not share it with data brokers.</p>
+                <h2>4. Keeping and deleting data</h2>
+                <p>Because your information stays on your device, you control it:</p>
+                <ul>
+                    <li>Remove downloaded content in ThemeUI: Settings &gt; Downloaded content &gt; Clear.</li>
+                    <li>Remove all ThemeUI data: Android Settings &gt; Apps &gt; ThemeUI &gt; Storage &gt; Clear storage, or uninstall the app.</li>
+                    <li>
+                        Data collected by Google for ads or purchases is kept and deleted under Google's policies. You can manage it at <a href="https://myaccount.google.com/" rel="noopener">myaccount.google.com</a>
+                        .
+                    </li>
+                </ul>
+                <h2>5. Children</h2>
+                <p>ThemeUI is not directed at children under 13, and we do not knowingly collect personal information from children. If you believe a child has provided personal information through the app, contact us and we will help remove it.</p>
+                <h2>6. Your rights</h2>
+                <p>Depending on where you live (for example under the GDPR in the EU or the CCPA in California), you may have rights to access, correct, delete or object to the processing of your personal information. We do not hold personal information about you on our own systems, but you can contact us with any request or question and we will respond within 30 days.</p>
+                <h2>7. Security</h2>
+                <p>Downloads use HTTPS, and files are stored in the app's private storage, which other apps cannot read. No method of storage or transfer is completely secure, but we work to protect the app and its content.</p>
+                <h2>8. Changes to this policy</h2>
+                <p>If we change how ThemeUI handles information, we will update this page and the effective date above. Significant changes will also be noted in the app's release notes on Google Play.</p>
+                <h2>9. Contact</h2>
+                <p>
+                    Bee Mach<br>
+                    Email: <a href="mailto:beemach.dev@gmail.com">beemach.dev@gmail.com</a>
+                </p>
+            </section>
+            <hr>
+            <!-- ============================================================== Tiếng Việt -->
+            <section id="vi" lang="vi">
+                <h1 style="font-size:24px;margin-top:24px">Chính sách quyền riêng tư của ThemeUI</h1>
+                <p class="date">Có hiệu lực từ: 17/10/2026</p>
+                <p>
+                    Chính sách này giải thích cách <strong>ThemeUI</strong>
+                    (gói <code>com.themeui.launcher</code>
+                    ), ứng dụng màn hình chính (launcher) cho Android với theme, hình nền, widget và bộ icon, xử lý thông tin. ThemeUI do <strong>Bee Mach</strong>
+                    ("chúng tôi") phát hành.
+                </p>
+                <div class="box">
+                    <strong>Tóm tắt</strong>
+                    <ul>
+                        <li>ThemeUI không có tài khoản và không cần đăng nhập.</li>
+                        <li>Danh sách ứng dụng, ảnh, thông báo và cài đặt của bạn chỉ được dùng trên điện thoại. Chúng tôi không tải chúng lên và không có máy chủ lưu dữ liệu của bạn.</li>
+                        <li>Ứng dụng tải nội dung theme từ dịch vụ lưu trữ tệp (GitHub). Quảng cáo và mua hàng trong ứng dụng do Google xử lý.</li>
+                    </ul>
+                </div>
+                <h2>1. Thông tin ứng dụng dùng trên thiết bị</h2>
+                <p>Một launcher cần một số quyền truy cập để hoạt động. Mọi thứ dưới đây được xử lý trên thiết bị và không gửi cho chúng tôi.</p>
+                <table>
+                    <tr>
+                        <th>Thông tin</th>
+                        <th>Lý do và cách dùng</th>
+                    </tr>
+                    <tr>
+                        <td>Danh sách ứng dụng đã cài</td>
+                        <td>Để hiện ứng dụng trên màn hình chính và ngăn kéo ứng dụng, sắp xếp, tìm kiếm, và gán mỗi ứng dụng với icon trong theme. Tên và icon ứng dụng được đọc từ Android và chỉ nằm trên thiết bị.</td>
+                    </tr>
+                    <tr>
+                        <td>Số thông báo (tùy chọn)</td>
+                        <td>
+                            Chỉ khi bạn bật <em>Chấm thông báo</em>
+                            và cấp quyền truy cập thông báo trong Cài đặt Android. ThemeUI đếm số thông báo chưa đọc của từng ứng dụng để hiện chấm trên icon. Ứng dụng không đọc, lưu hay gửi nội dung thông báo. Bạn có thể tắt bất cứ lúc nào trong Cài đặt Android.
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>Ảnh bạn chọn</td>
+                        <td>Chỉ khi bạn thêm ảnh vào widget ảnh. Bạn chọn ảnh bằng trình chọn ảnh của Android; ThemeUI giữ một bản thu nhỏ trong bộ nhớ riêng của ứng dụng để widget hiển thị. Ảnh không bao giờ được tải lên.</td>
+                    </tr>
+                    <tr>
+                        <td>Widget của ứng dụng khác</td>
+                        <td>Nếu bạn thêm widget Android lên màn hình chính, ThemeUI hiển thị chúng. Nội dung widget do chính ứng dụng cung cấp widget đó tạo ra.</td>
+                    </tr>
+                    <tr>
+                        <td>Cài đặt của bạn</td>
+                        <td>Theme, hình nền, bộ icon, bố cục, thư mục, mục yêu thích, ngôn ngữ và trạng thái Pro được lưu trong bộ nhớ riêng của ứng dụng.</td>
+                    </tr>
+                </table>
+                <p>Nếu bạn đã bật sao lưu thiết bị Android, Android có thể đưa cài đặt của ThemeUI vào bản sao lưu trong tài khoản Google của bạn. Việc này do Google xử lý theo chính sách riêng của Google.</p>
+                <h2>2. Quyền truy cập</h2>
+                <ul>
+                    <li>
+                        <strong>Internet và trạng thái mạng</strong>
+                        : để tải theme, hình nền, widget và bộ icon.
+                    </li>
+                    <li>
+                        <strong>Đặt hình nền</strong>
+                        : để áp dụng hình nền bạn chọn cho màn hình chính và màn hình khóa.
+                    </li>
+                    <li>
+                        <strong>Mở thanh trạng thái</strong>
+                        : để bạn vuốt xuống trên màn hình chính là mở thanh thông báo.
+                    </li>
+                    <li>
+                        <strong>Yêu cầu gỡ cài đặt</strong>
+                        : để mở hộp thoại gỡ ứng dụng của Android khi bạn chọn Gỡ cài đặt. Android luôn hỏi bạn xác nhận.
+                    </li>
+                    <li>
+                        <strong>Vai trò ứng dụng màn hình chính</strong>
+                        : ThemeUI chỉ thay màn hình chính sau khi bạn chọn nó làm ứng dụng màn hình chính mặc định. Bạn có thể đổi lại trong Cài đặt Android &gt;Ứng dụng &gt;Ứng dụng mặc định.
+                    </li>
+                    <li>
+                        <strong>Truy cập thông báo</strong>
+                        (tùy chọn) và <strong>quyền tạo widget</strong>
+                        (Android hỏi riêng cho từng nhà cung cấp widget), như mô tả ở trên.
+                    </li>
+                </ul>
+                <h2>3. Thông tin rời khỏi thiết bị</h2>
+                <h3>Tải nội dung</h3>
+                <p>
+                    Theme, hình nền, bộ icon và ảnh widget được tải qua kết nối mã hóa (HTTPS) từ GitHub (<code>raw.githubusercontent.com</code>
+                    ), nơi lưu các tệp nội dung của chúng tôi. Như mọi máy chủ web, GitHub nhận địa chỉ IP và thông tin kỹ thuật cơ bản của mỗi yêu cầu (như thời gian và tệp được tải). Chúng tôi không gửi thông tin cá nhân nào kèm các yêu cầu này. Xem <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">Tuyên bố quyền riêng tư của GitHub</a>
+                    .
+                </p>
+                <h3>Quảng cáo</h3>
+                <p>
+                    Một số nội dung có thể mở khóa bằng cách xem một quảng cáo ngắn. Quảng cáo do Google AdMob cung cấp. Khi quảng cáo được yêu cầu hoặc hiển thị, AdMob có thể thu thập mã nhận dạng quảng cáo của thiết bị, địa chỉ IP, vị trí gần đúng suy ra từ IP, thông tin thiết bị và ứng dụng, và cách bạn tương tác với quảng cáo, nhằm hiển thị, đo lường quảng cáo và chống gian lận. Khi luật yêu cầu (ví dụ ở EEA, Vương quốc Anh và Thụy Sĩ), ứng dụng sẽ xin sự đồng ý của bạn trước khi quảng cáo dùng dữ liệu cá nhân. Bạn có thể đặt lại hoặc xóa mã nhận dạng quảng cáo trong Cài đặt Android &gt;Quyền riêng tư &gt;Quảng cáo (một số máy: Cài đặt &gt;Google &gt;Quảng cáo). Xem <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">cách Google sử dụng thông tin từ các ứng dụng dùng dịch vụ của Google</a>
+                    . ThemeUI Pro không có quảng cáo.
+                </p>
+                <h3>Mua hàng</h3>
+                <p>
+                    ThemeUI Pro được mua qua Google Play. Việc thanh toán do Google xử lý hoàn toàn; chúng tôi không bao giờ thấy thông tin thẻ hay thanh toán của bạn. Ứng dụng nhận xác nhận từ Google Play để mở khóa Pro trên thiết bị và khôi phục lại sau này. Xem <a href="https://policies.google.com/privacy" rel="noopener">Chính sách quyền riêng tư của Google</a>
+                    .
+                </p>
+                <h3>Tìm kiếm web và liên kết</h3>
+                <p>Nếu bạn tìm kiếm web từ ngăn kéo ứng dụng, ThemeUI mở kết quả trong trình duyệt của bạn (Google Search). Chia sẻ, đánh giá ứng dụng và mở chính sách này cũng chuyển sang ứng dụng khác. Các ứng dụng đó tuân theo chính sách riêng của chúng.</p>
+                <p>Chúng tôi không dùng công cụ phân tích (analytics) hay báo lỗi (crash reporting), không bán thông tin của bạn và không chia sẻ với bên môi giới dữ liệu.</p>
+                <h2>4. Lưu giữ và xóa dữ liệu</h2>
+                <p>Vì thông tin nằm trên thiết bị của bạn, bạn tự kiểm soát:</p>
+                <ul>
+                    <li>Xóa nội dung đã tải trong ThemeUI: Cài đặt &gt; Nội dung đã tải &gt; Xóa.</li>
+                    <li>Xóa toàn bộ dữ liệu ThemeUI: Cài đặt Android &gt; Ứng dụng &gt; ThemeUI &gt; Bộ nhớ &gt; Xóa bộ nhớ, hoặc gỡ ứng dụng.</li>
+                    <li>
+                        Dữ liệu Google thu thập cho quảng cáo hoặc mua hàng được lưu và xóa theo chính sách của Google. Bạn có thể quản lý tại <a href="https://myaccount.google.com/" rel="noopener">myaccount.google.com</a>
+                        .
+                    </li>
+                </ul>
+                <h2>5. Trẻ em</h2>
+                <p>ThemeUI không dành cho trẻ em dưới 13 tuổi và chúng tôi không cố ý thu thập thông tin cá nhân của trẻ em. Nếu bạn cho rằng một trẻ em đã cung cấp thông tin cá nhân qua ứng dụng, hãy liên hệ để chúng tôi hỗ trợ xóa.</p>
+                <h2>6. Quyền của bạn</h2>
+                <p>Tùy nơi bạn sống (ví dụ theo GDPR ở EU hoặc CCPA ở California), bạn có thể có quyền truy cập, sửa, xóa hoặc phản đối việc xử lý thông tin cá nhân của mình. Chúng tôi không lưu thông tin cá nhân của bạn trên hệ thống riêng, nhưng bạn có thể liên hệ với mọi yêu cầu hoặc câu hỏi và chúng tôi sẽ trả lời trong vòng 30 ngày.</p>
+                <h2>7. Bảo mật</h2>
+                <p>Việc tải dùng HTTPS, và tệp được lưu trong bộ nhớ riêng của ứng dụng mà ứng dụng khác không đọc được. Không có cách lưu trữ hay truyền tải nào an toàn tuyệt đối, nhưng chúng tôi luôn cố gắng bảo vệ ứng dụng và nội dung.</p>
+                <h2>8. Thay đổi chính sách</h2>
+                <p>Nếu chúng tôi thay đổi cách ThemeUI xử lý thông tin, chúng tôi sẽ cập nhật trang này và ngày hiệu lực ở trên. Thay đổi quan trọng cũng sẽ được ghi trong phần "Có gì mới" của ứng dụng trên Google Play.</p>
+                <h2>9. Liên hệ</h2>
+                <p>
+                    Bee Mach<br>
+                    Email: <a href="mailto:beemach.dev@gmail.com">beemach.dev@gmail.com</a>
+                </p>
+            </section>
+        </div>
+    </body>
 </html>
