@@ -182,7 +182,7 @@
                 </div>
                 <div>
                     <h1>ThemeUI Privacy Policy</h1>
-                    <p class="date">Effective date: October 17, 2026</p>
+                    <p class="date">Effective date: December 27, 2026</p>
                 </div>
             </header>
             <nav class="lang">
@@ -193,7 +193,7 @@
             <section id="en" lang="en">
                 <p>
                     This policy explains how <strong>ThemeUI</strong>
-                    (package <code>com.themeui.launcher</code>
+                    (package <code>com.tuho.themeui.launcher</code>
                     ), a home screen launcher for Android with themes, wallpapers, widgets and icon packs, handles information. ThemeUI is published by <strong>Bee Mach</strong>
                     ("we", "us").
                 </p>
@@ -201,12 +201,14 @@
                     <strong>In short</strong>
                     <ul>
                         <li>ThemeUI has no accounts and no sign-in.</li>
-                        <li>Your app list, photos, notifications and settings are used on your phone only. We do not upload them and we do not run servers that store your data.</li>
-                        <li>The app downloads theme content from a file host (GitHub). Ads and in-app purchases are handled by Google.</li>
+                        <li>ThemeUI has no ads and does not collect your advertising ID.</li>
+                        <li>Your app list, photos and notifications are used on your phone only and are never uploaded.</li>
+                        <li>We use Google's Firebase Analytics and Firebase Crashlytics to see how the app is used and to fix crashes. They do not receive your name, email, photos, app list or notifications.</li>
+                        <li>The app downloads theme content from a file host (GitHub). Purchases are handled by Google Play.</li>
                     </ul>
                 </div>
                 <h2>1. Information the app uses on your device</h2>
-                <p>A launcher needs some access to your phone to work. Everything below is processed on your device and is not sent to us.</p>
+                <p>A launcher needs some access to your phone to work. Everything below is processed on your device. The only part of it that is also sent is a few choices, such as your theme and language, listed under “Usage statistics” in section 3.</p>
                 <table>
                     <tr>
                         <th>What</th>
@@ -225,7 +227,7 @@
                     </tr>
                     <tr>
                         <td>Photos you choose</td>
-                        <td>Only when you add a photo to a photo widget. You pick the picture with the Android photo picker; ThemeUI keeps a resized copy in its private storage so the widget can show it. The photo is never uploaded.</td>
+                        <td>Only when you add a photo to a photo widget or use one in place of a theme's wallpaper. You pick the picture with the Android photo picker; ThemeUI keeps a copy in its private storage so it can show it. The photo is never uploaded.</td>
                     </tr>
                     <tr>
                         <td>Widgets from other apps</td>
@@ -257,7 +259,7 @@
                     </li>
                     <li>
                         <strong>Home app role</strong>
-                        : ThemeUI only replaces your home screen after you choose it as the default home app. You can switch back in Android Settings &gt;Apps &gt;Default apps.
+                        : ThemeUI only replaces your home screen after you choose it as the default home app. You can switch back in Android Settings &gt; Apps &gt; Default apps.
                     </li>
                     <li>
                         <strong>Notification access</strong>
@@ -269,38 +271,54 @@
                 <h3>Downloading content</h3>
                 <p>
                     Themes, wallpapers, icon packs and widget art are downloaded over an encrypted connection (HTTPS) from GitHub (<code>raw.githubusercontent.com</code>
-                    ), which hosts our content files. Like any web server, GitHub receives your IP address and basic technical information about each request (such as the time and the file requested). We do not send any personal information with these requests. See the <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">GitHub Privacy Statement</a>
+                    ), which hosts our content files. Like any web server, GitHub receives your IP address and basic technical information about each request (such as the time and the file requested). We do not add your name, contact details or any user identifier to these requests. See the <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">GitHub Privacy Statement</a>
                     .
                 </p>
-                <h3>Advertising</h3>
-                <p>
-                    Some content can be unlocked by watching a short ad. Ads are provided by Google AdMob. When an ad is requested or shown, AdMob may collect your device's advertising ID, IP address, approximate location derived from the IP address, device and app information, and how you interact with the ad, to show ads, measure them and prevent fraud. Where required by law (for example in the EEA, UK and Switzerland), the app asks for your consent before ads use personal data. You can reset or delete your advertising ID in Android Settings &gt;Privacy &gt;Ads (on some phones: Settings &gt;Google &gt;Ads). See <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">how Google uses information from apps that use its services</a>
-                    . ThemeUI Pro removes ads.
-                </p>
+                <h3>Usage statistics (Firebase Analytics)</h3>
+                <p>We use Google Analytics for Firebase to understand which features and themes are used, where people get stuck, and what to improve. It collects:</p>
+                <ul>
+                    <li>an app-instance ID: an identifier created for this installation of the app, not your name or account;</li>
+                    <li>what you do in ThemeUI: screens opened, themes, wallpapers, widgets and icon packs viewed or applied, setup steps, and use of the ThemeUI Pro screen;</li>
+                    <li>a few app settings: your current theme, app language, whether ThemeUI is your home app, and whether you have Pro and which plan;</li>
+                    <li>purchase events: the product, price and result, never your card or payment details;</li>
+                    <li>device and app details: such as phone model, Android version, language, app version and where the app was installed from;</li>
+                    <li>approximate location (such as country or city) that Google derives from your IP address. ThemeUI does not ask for location permission.</li>
+                </ul>
+                <p>We do not use this information for advertising, and the app is set not to read your advertising ID. It does not include the names of your installed apps, your photos, your notifications or what you type in search.</p>
+                <h3>Crash reports (Firebase Crashlytics)</h3>
+                <p>If ThemeUI crashes, Firebase Crashlytics sends us a report so we can fix the problem. It contains the error and the code that was running, the time, the app version, the phone model, Android version, memory and storage state, and an identifier created for this installation.</p>
+                <p>Both services are provided by Google, which processes this information on servers that may be outside your country. Data is encrypted while it is sent. See <a href="https://firebase.google.com/support/privacy" rel="noopener">Privacy and Security in Firebase</a>, <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">how Google uses information from apps that use its services</a> and the <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>.</p>
+                <h3>Earlier versions with ads</h3>
+                <p>Versions released before the effective date above could show ads from Google AdMob and its partner Liftoff Monetize (Vungle), which may collect your advertising ID, IP address, device information and interactions with ads. Update ThemeUI to the latest version to remove them. You can also reset or delete your advertising ID in Android Settings.</p>
                 <h3>Purchases</h3>
                 <p>
                     ThemeUI Pro is bought through Google Play. Payment is handled entirely by Google; we never see your card or payment details. The app receives a confirmation from Google Play so it can unlock Pro on your device and restore it later. See the <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>
                     .
                 </p>
                 <h3>Web search and links</h3>
-                <p>If you search the web from the app drawer, ThemeUI opens your search in your browser (Google Search). Sharing, rating the app and opening this policy also hand off to other apps. What those apps do is covered by their own policies.</p>
-                <p>We do not use analytics or crash-reporting tools, we do not sell your information, and we do not share it with data brokers.</p>
+                <p>If you search the web from the app drawer, ThemeUI opens your search in your browser (Google Search). Sharing and rating the app also hand off to other apps. What those apps do is covered by their own policies.</p>
+                <p>We do not sell your information and we do not share it with data brokers or advertisers.</p>
                 <h2>4. Keeping and deleting data</h2>
-                <p>Because your information stays on your device, you control it:</p>
+                <p>You control what is stored on your device:</p>
                 <ul>
                     <li>Remove downloaded content in ThemeUI: Settings &gt; Downloaded content &gt; Clear.</li>
                     <li>Remove all ThemeUI data: Android Settings &gt; Apps &gt; ThemeUI &gt; Storage &gt; Clear storage, or uninstall the app.</li>
-                    <li>
-                        Data collected by Google for ads or purchases is kept and deleted under Google's policies. You can manage it at <a href="https://myaccount.google.com/" rel="noopener">myaccount.google.com</a>
-                        .
-                    </li>
                 </ul>
+                <p>Data held by Google's services:</p>
+                <ul>
+                    <li>Usage statistics linked to an app-instance ID are kept for no more than 14 months, then deleted. Combined reports that do not identify an installation may be kept longer.</li>
+                    <li>Crash reports and their identifiers are kept for 90 days, after which Google starts removing them.</li>
+                    <li>Clearing ThemeUI's storage or uninstalling it removes the identifiers from your phone. A new installation gets new ones.</li>
+                    <li>Purchase records are kept by Google Play. You can see them in your <a href="https://myaccount.google.com/" rel="noopener">Google Account</a>.</li>
+                </ul>
+                <p>To ask us to delete usage or crash data about your installation, email us at the address below. Because these records do not contain your name or email, we may need more details from you to find them, and may not always be able to.</p>
                 <h2>5. Children</h2>
-                <p>ThemeUI is not directed at children under 13, and we do not knowingly collect personal information from children. If you believe a child has provided personal information through the app, contact us and we will help remove it.</p>
+                <p>ThemeUI is made for a general audience, and children may use it too. It shows no ads, has no accounts, chat or public profiles, does not collect the advertising ID, and does not ask for a name, email address, phone number or precise location. The usage statistics and crash reports described in section 3 are collected only to run, fix and improve the app, not to build profiles or to target advertising.</p>
+                <p>Purchases go through Google Play, where parents can require approval or a password. If you are a parent or guardian and have a question, or want data about your child's use of the app deleted, contact us at the address below.</p>
                 <h2>6. Your rights</h2>
-                <p>Depending on where you live (for example under the GDPR in the EU or the CCPA in California), you may have rights to access, correct, delete or object to the processing of your personal information. We do not hold personal information about you on our own systems, but you can contact us with any request or question and we will respond within 30 days.</p>
+                <p>Depending on where you live (for example under the GDPR in the EU or the CCPA in California), you may have rights to access, correct, delete or object to the processing of your personal information. We do not keep your information on servers of our own; usage and crash data is held for us by Google. You can contact us with any request or question and we will respond within 30 days.</p>
                 <h2>7. Security</h2>
-                <p>Downloads use HTTPS, and files are stored in the app's private storage, which other apps cannot read. No method of storage or transfer is completely secure, but we work to protect the app and its content.</p>
+                <p>Downloads, usage statistics and crash reports are sent over encrypted connections, and files are stored in the app's private storage, which other apps cannot read. No method of storage or transfer is completely secure, but we work to protect the app and its content.</p>
                 <h2>8. Changes to this policy</h2>
                 <p>If we change how ThemeUI handles information, we will update this page and the effective date above. Significant changes will also be noted in the app's release notes on Google Play.</p>
                 <h2>9. Contact</h2>
@@ -313,10 +331,10 @@
             <!-- ============================================================== Tiếng Việt -->
             <section id="vi" lang="vi">
                 <h1 style="font-size:24px;margin-top:24px">Chính sách quyền riêng tư của ThemeUI</h1>
-                <p class="date">Có hiệu lực từ: 17/10/2026</p>
+                <p class="date">Có hiệu lực từ: 27/12/2026</p>
                 <p>
                     Chính sách này giải thích cách <strong>ThemeUI</strong>
-                    (gói <code>com.themeui.launcher</code>
+                    (gói <code>com.tuho.themeui.launcher</code>
                     ), ứng dụng màn hình chính (launcher) cho Android với theme, hình nền, widget và bộ icon, xử lý thông tin. ThemeUI do <strong>Bee Mach</strong>
                     ("chúng tôi") phát hành.
                 </p>
@@ -324,12 +342,14 @@
                     <strong>Tóm tắt</strong>
                     <ul>
                         <li>ThemeUI không có tài khoản và không cần đăng nhập.</li>
-                        <li>Danh sách ứng dụng, ảnh, thông báo và cài đặt của bạn chỉ được dùng trên điện thoại. Chúng tôi không tải chúng lên và không có máy chủ lưu dữ liệu của bạn.</li>
-                        <li>Ứng dụng tải nội dung theme từ dịch vụ lưu trữ tệp (GitHub). Quảng cáo và mua hàng trong ứng dụng do Google xử lý.</li>
+                        <li>ThemeUI không có quảng cáo và không thu thập mã nhận dạng quảng cáo của bạn.</li>
+                        <li>Danh sách ứng dụng, ảnh và thông báo của bạn chỉ được dùng trên điện thoại và không bao giờ được tải lên.</li>
+                        <li>Chúng tôi dùng Firebase Analytics và Firebase Crashlytics của Google để biết ứng dụng được dùng thế nào và để sửa lỗi. Các dịch vụ này không nhận tên, email, ảnh, danh sách ứng dụng hay thông báo của bạn.</li>
+                        <li>Ứng dụng tải nội dung theme từ dịch vụ lưu trữ tệp (GitHub). Việc mua hàng do Google Play xử lý.</li>
                     </ul>
                 </div>
                 <h2>1. Thông tin ứng dụng dùng trên thiết bị</h2>
-                <p>Một launcher cần một số quyền truy cập để hoạt động. Mọi thứ dưới đây được xử lý trên thiết bị và không gửi cho chúng tôi.</p>
+                <p>Một launcher cần một số quyền truy cập để hoạt động. Mọi thứ dưới đây được xử lý trên thiết bị. Chỉ một vài lựa chọn, như theme và ngôn ngữ, được gửi đi như nêu ở phần “Thống kê sử dụng” trong mục 3.</p>
                 <table>
                     <tr>
                         <th>Thông tin</th>
@@ -348,7 +368,7 @@
                     </tr>
                     <tr>
                         <td>Ảnh bạn chọn</td>
-                        <td>Chỉ khi bạn thêm ảnh vào widget ảnh. Bạn chọn ảnh bằng trình chọn ảnh của Android; ThemeUI giữ một bản thu nhỏ trong bộ nhớ riêng của ứng dụng để widget hiển thị. Ảnh không bao giờ được tải lên.</td>
+                        <td>Chỉ khi bạn thêm ảnh vào widget ảnh hoặc dùng ảnh thay hình nền của theme. Bạn chọn ảnh bằng trình chọn ảnh của Android; ThemeUI giữ một bản sao trong bộ nhớ riêng của ứng dụng để hiển thị. Ảnh không bao giờ được tải lên.</td>
                     </tr>
                     <tr>
                         <td>Widget của ứng dụng khác</td>
@@ -380,7 +400,7 @@
                     </li>
                     <li>
                         <strong>Vai trò ứng dụng màn hình chính</strong>
-                        : ThemeUI chỉ thay màn hình chính sau khi bạn chọn nó làm ứng dụng màn hình chính mặc định. Bạn có thể đổi lại trong Cài đặt Android &gt;Ứng dụng &gt;Ứng dụng mặc định.
+                        : ThemeUI chỉ thay màn hình chính sau khi bạn chọn nó làm ứng dụng màn hình chính mặc định. Bạn có thể đổi lại trong Cài đặt Android &gt; Ứng dụng &gt; Ứng dụng mặc định.
                     </li>
                     <li>
                         <strong>Truy cập thông báo</strong>
@@ -392,38 +412,54 @@
                 <h3>Tải nội dung</h3>
                 <p>
                     Theme, hình nền, bộ icon và ảnh widget được tải qua kết nối mã hóa (HTTPS) từ GitHub (<code>raw.githubusercontent.com</code>
-                    ), nơi lưu các tệp nội dung của chúng tôi. Như mọi máy chủ web, GitHub nhận địa chỉ IP và thông tin kỹ thuật cơ bản của mỗi yêu cầu (như thời gian và tệp được tải). Chúng tôi không gửi thông tin cá nhân nào kèm các yêu cầu này. Xem <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">Tuyên bố quyền riêng tư của GitHub</a>
+                    ), nơi lưu các tệp nội dung của chúng tôi. Như mọi máy chủ web, GitHub nhận địa chỉ IP và thông tin kỹ thuật cơ bản của mỗi yêu cầu (như thời gian và tệp được tải). Chúng tôi không gửi kèm tên, thông tin liên hệ hay mã nhận dạng người dùng nào trong các yêu cầu này. Xem <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">Tuyên bố quyền riêng tư của GitHub</a>
                     .
                 </p>
-                <h3>Quảng cáo</h3>
-                <p>
-                    Một số nội dung có thể mở khóa bằng cách xem một quảng cáo ngắn. Quảng cáo do Google AdMob cung cấp. Khi quảng cáo được yêu cầu hoặc hiển thị, AdMob có thể thu thập mã nhận dạng quảng cáo của thiết bị, địa chỉ IP, vị trí gần đúng suy ra từ IP, thông tin thiết bị và ứng dụng, và cách bạn tương tác với quảng cáo, nhằm hiển thị, đo lường quảng cáo và chống gian lận. Khi luật yêu cầu (ví dụ ở EEA, Vương quốc Anh và Thụy Sĩ), ứng dụng sẽ xin sự đồng ý của bạn trước khi quảng cáo dùng dữ liệu cá nhân. Bạn có thể đặt lại hoặc xóa mã nhận dạng quảng cáo trong Cài đặt Android &gt;Quyền riêng tư &gt;Quảng cáo (một số máy: Cài đặt &gt;Google &gt;Quảng cáo). Xem <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">cách Google sử dụng thông tin từ các ứng dụng dùng dịch vụ của Google</a>
-                    . ThemeUI Pro không có quảng cáo.
-                </p>
+                <h3>Thống kê sử dụng (Firebase Analytics)</h3>
+                <p>Chúng tôi dùng Google Analytics cho Firebase để biết tính năng và theme nào được dùng, người dùng gặp khó ở đâu và cần cải thiện gì. Dịch vụ này thu thập:</p>
+                <ul>
+                    <li>mã phiên bản cài đặt (app-instance ID): mã được tạo cho lần cài ứng dụng này, không phải tên hay tài khoản của bạn;</li>
+                    <li>thao tác trong ThemeUI: màn hình đã mở, theme, hình nền, widget và bộ icon đã xem hoặc áp dụng, các bước thiết lập, và việc dùng màn ThemeUI Pro;</li>
+                    <li>một vài cài đặt: theme đang dùng, ngôn ngữ ứng dụng, ThemeUI có phải màn hình chính hay không, bạn có Pro hay không và gói nào;</li>
+                    <li>sự kiện mua hàng: sản phẩm, giá và kết quả, không bao giờ có thông tin thẻ hay thanh toán;</li>
+                    <li>thông tin thiết bị và ứng dụng: như đời máy, phiên bản Android, ngôn ngữ, phiên bản ứng dụng và nguồn cài đặt;</li>
+                    <li>vị trí gần đúng (như quốc gia hoặc thành phố) do Google suy ra từ địa chỉ IP. ThemeUI không xin quyền vị trí.</li>
+                </ul>
+                <p>Chúng tôi không dùng thông tin này cho quảng cáo, và ứng dụng được đặt để không đọc mã nhận dạng quảng cáo. Thông tin này không gồm tên các ứng dụng bạn đã cài, ảnh, thông báo hay nội dung bạn gõ khi tìm kiếm.</p>
+                <h3>Báo cáo lỗi (Firebase Crashlytics)</h3>
+                <p>Nếu ThemeUI gặp sự cố, Firebase Crashlytics gửi cho chúng tôi một báo cáo để sửa lỗi. Báo cáo gồm lỗi và đoạn mã đang chạy, thời điểm, phiên bản ứng dụng, đời máy, phiên bản Android, tình trạng bộ nhớ và dung lượng, cùng một mã được tạo cho lần cài đặt này.</p>
+                <p>Cả hai dịch vụ do Google cung cấp; Google xử lý thông tin này trên máy chủ có thể nằm ngoài quốc gia của bạn. Dữ liệu được mã hóa khi gửi. Xem <a href="https://firebase.google.com/support/privacy" rel="noopener">Quyền riêng tư và bảo mật trong Firebase</a>, <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">cách Google sử dụng thông tin từ các ứng dụng dùng dịch vụ của Google</a> và <a href="https://policies.google.com/privacy" rel="noopener">Chính sách quyền riêng tư của Google</a>.</p>
+                <h3>Các phiên bản cũ có quảng cáo</h3>
+                <p>Các phiên bản phát hành trước ngày hiệu lực ở trên có thể hiện quảng cáo của Google AdMob và đối tác Liftoff Monetize (Vungle); các bên này có thể thu thập mã nhận dạng quảng cáo, địa chỉ IP, thông tin thiết bị và tương tác với quảng cáo. Hãy cập nhật ThemeUI lên bản mới nhất để không còn quảng cáo. Bạn cũng có thể đặt lại hoặc xóa mã nhận dạng quảng cáo trong Cài đặt Android.</p>
                 <h3>Mua hàng</h3>
                 <p>
                     ThemeUI Pro được mua qua Google Play. Việc thanh toán do Google xử lý hoàn toàn; chúng tôi không bao giờ thấy thông tin thẻ hay thanh toán của bạn. Ứng dụng nhận xác nhận từ Google Play để mở khóa Pro trên thiết bị và khôi phục lại sau này. Xem <a href="https://policies.google.com/privacy" rel="noopener">Chính sách quyền riêng tư của Google</a>
                     .
                 </p>
                 <h3>Tìm kiếm web và liên kết</h3>
-                <p>Nếu bạn tìm kiếm web từ ngăn kéo ứng dụng, ThemeUI mở kết quả trong trình duyệt của bạn (Google Search). Chia sẻ, đánh giá ứng dụng và mở chính sách này cũng chuyển sang ứng dụng khác. Các ứng dụng đó tuân theo chính sách riêng của chúng.</p>
-                <p>Chúng tôi không dùng công cụ phân tích (analytics) hay báo lỗi (crash reporting), không bán thông tin của bạn và không chia sẻ với bên môi giới dữ liệu.</p>
+                <p>Nếu bạn tìm kiếm web từ ngăn kéo ứng dụng, ThemeUI mở kết quả trong trình duyệt của bạn (Google Search). Chia sẻ và đánh giá ứng dụng cũng chuyển sang ứng dụng khác. Các ứng dụng đó tuân theo chính sách riêng của chúng.</p>
+                <p>Chúng tôi không bán thông tin của bạn và không chia sẻ với bên môi giới dữ liệu hay nhà quảng cáo.</p>
                 <h2>4. Lưu giữ và xóa dữ liệu</h2>
-                <p>Vì thông tin nằm trên thiết bị của bạn, bạn tự kiểm soát:</p>
+                <p>Bạn tự kiểm soát những gì được lưu trên thiết bị:</p>
                 <ul>
                     <li>Xóa nội dung đã tải trong ThemeUI: Cài đặt &gt; Nội dung đã tải &gt; Xóa.</li>
                     <li>Xóa toàn bộ dữ liệu ThemeUI: Cài đặt Android &gt; Ứng dụng &gt; ThemeUI &gt; Bộ nhớ &gt; Xóa bộ nhớ, hoặc gỡ ứng dụng.</li>
-                    <li>
-                        Dữ liệu Google thu thập cho quảng cáo hoặc mua hàng được lưu và xóa theo chính sách của Google. Bạn có thể quản lý tại <a href="https://myaccount.google.com/" rel="noopener">myaccount.google.com</a>
-                        .
-                    </li>
                 </ul>
+                <p>Dữ liệu do dịch vụ của Google lưu giữ:</p>
+                <ul>
+                    <li>Thống kê sử dụng gắn với mã phiên bản cài đặt được giữ không quá 14 tháng rồi bị xóa. Báo cáo tổng hợp không xác định được từng lần cài đặt có thể được giữ lâu hơn.</li>
+                    <li>Báo cáo lỗi và các mã đi kèm được giữ 90 ngày, sau đó Google bắt đầu xóa.</li>
+                    <li>Xóa bộ nhớ của ThemeUI hoặc gỡ ứng dụng sẽ xóa các mã này khỏi điện thoại. Lần cài mới sẽ có mã mới.</li>
+                    <li>Lịch sử mua hàng do Google Play lưu giữ. Bạn có thể xem trong <a href="https://myaccount.google.com/" rel="noopener">Tài khoản Google</a>.</li>
+                </ul>
+                <p>Để yêu cầu xóa dữ liệu sử dụng hoặc báo cáo lỗi của lần cài đặt của bạn, hãy gửi email tới địa chỉ bên dưới. Vì các dữ liệu này không chứa tên hay email, chúng tôi có thể cần bạn cung cấp thêm chi tiết để tìm và không phải lúc nào cũng tìm được.</p>
                 <h2>5. Trẻ em</h2>
-                <p>ThemeUI không dành cho trẻ em dưới 13 tuổi và chúng tôi không cố ý thu thập thông tin cá nhân của trẻ em. Nếu bạn cho rằng một trẻ em đã cung cấp thông tin cá nhân qua ứng dụng, hãy liên hệ để chúng tôi hỗ trợ xóa.</p>
+                <p>ThemeUI dành cho mọi đối tượng và trẻ em cũng có thể sử dụng. Ứng dụng không có quảng cáo, không có tài khoản, trò chuyện hay hồ sơ công khai, không thu thập mã nhận dạng quảng cáo, và không hỏi tên, email, số điện thoại hay vị trí chính xác. Thống kê sử dụng và báo cáo lỗi nêu ở mục 3 chỉ được thu thập để vận hành, sửa lỗi và cải thiện ứng dụng, không dùng để lập hồ sơ người dùng hay nhắm quảng cáo.</p>
+                <p>Việc mua hàng đi qua Google Play, nơi phụ huynh có thể yêu cầu phê duyệt hoặc mật khẩu. Nếu bạn là cha mẹ hoặc người giám hộ và có câu hỏi, hoặc muốn xóa dữ liệu về việc con bạn dùng ứng dụng, hãy liên hệ theo địa chỉ bên dưới.</p>
                 <h2>6. Quyền của bạn</h2>
-                <p>Tùy nơi bạn sống (ví dụ theo GDPR ở EU hoặc CCPA ở California), bạn có thể có quyền truy cập, sửa, xóa hoặc phản đối việc xử lý thông tin cá nhân của mình. Chúng tôi không lưu thông tin cá nhân của bạn trên hệ thống riêng, nhưng bạn có thể liên hệ với mọi yêu cầu hoặc câu hỏi và chúng tôi sẽ trả lời trong vòng 30 ngày.</p>
+                <p>Tùy nơi bạn sống (ví dụ theo GDPR ở EU hoặc CCPA ở California), bạn có thể có quyền truy cập, sửa, xóa hoặc phản đối việc xử lý thông tin cá nhân của mình. Chúng tôi không lưu thông tin của bạn trên máy chủ riêng; dữ liệu sử dụng và báo cáo lỗi do Google lưu giữ thay chúng tôi. Bạn có thể liên hệ với mọi yêu cầu hoặc câu hỏi và chúng tôi sẽ trả lời trong vòng 30 ngày.</p>
                 <h2>7. Bảo mật</h2>
-                <p>Việc tải dùng HTTPS, và tệp được lưu trong bộ nhớ riêng của ứng dụng mà ứng dụng khác không đọc được. Không có cách lưu trữ hay truyền tải nào an toàn tuyệt đối, nhưng chúng tôi luôn cố gắng bảo vệ ứng dụng và nội dung.</p>
+                <p>Nội dung tải về, thống kê sử dụng và báo cáo lỗi đều được gửi qua kết nối mã hóa, và tệp được lưu trong bộ nhớ riêng của ứng dụng mà ứng dụng khác không đọc được. Không có cách lưu trữ hay truyền tải nào an toàn tuyệt đối, nhưng chúng tôi luôn cố gắng bảo vệ ứng dụng và nội dung.</p>
                 <h2>8. Thay đổi chính sách</h2>
                 <p>Nếu chúng tôi thay đổi cách ThemeUI xử lý thông tin, chúng tôi sẽ cập nhật trang này và ngày hiệu lực ở trên. Thay đổi quan trọng cũng sẽ được ghi trong phần "Có gì mới" của ứng dụng trên Google Play.</p>
                 <h2>9. Liên hệ</h2>
